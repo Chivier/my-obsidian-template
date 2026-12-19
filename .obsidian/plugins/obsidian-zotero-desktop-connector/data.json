@@ -1,0 +1,43 @@
+{
+  "database": "Zotero",
+  "noteImportFolder": "1-Knowledge/References",
+  "pdfExportImageDPI": 120,
+  "pdfExportImageFormat": "jpg",
+  "pdfExportImageQuality": 90,
+  "citeFormats": [
+    {
+      "name": "zotero cite",
+      "format": "template",
+      "cslStyle": "ieee-with-url",
+      "template": "[{{title}}]({{select}})"
+    },
+    {
+      "name": "pure cite",
+      "format": "template",
+      "template": "[{{title}}]({{url}})",
+      "cslStyle": "ieee-with-url"
+    }
+  ],
+  "exportFormats": [
+    {
+      "name": "Import #2",
+      "outputPathTemplate": "1-Knowledge/References/{{citekey}}.md",
+      "imageOutputPathTemplate": "Appendix/zotero/{{citekey}}/",
+      "imageBaseNameTemplate": "image",
+      "templatePath": "Templates/ZoteroTemplate.md"
+    },
+    {
+      "name": "Zotero Import",
+      "outputPathTemplate": "1-Knowledge/References/{{citekey}}.md",
+      "imageOutputPathTemplate": "Appendix/zotero/{{citekey}}/",
+      "imageBaseNameTemplate": "image",
+      "templatePath": "Templates/ZoteroTemplate.md",
+      "cslStyle": "ieee-with-url"
+    }
+  ],
+  "citeSuggestTemplate": "[[{{citekey}}]]",
+  "openNoteAfterImport": true,
+  "whichNotesToOpenAfterImport": "first-imported-note",
+  "shouldShowCiteSuggest": true,
+  "shouldConcat": true
+}

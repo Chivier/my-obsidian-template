@@ -1,0 +1,16 @@
+{
+  "showLineNumber": true,
+  "lineWrap": true,
+  "foldHeading": true,
+  "alwaysUpdateLinks": true,
+  "livePreview": true,
+  "attachmentFolderPath": "Appendix/Projects/figures",
+  "useMarkdownLinks": false,
+  "newFileLocation": "current",
+  "newFileFolderPath": "0-Draft",
+  "readableLineLength": true,
+  "propertiesInDocument": "visible",
+  "newLinkFormat": "shortest",
+  "foldIndent": true,
+  "smartIndentList": true
+}

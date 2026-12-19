@@ -1,0 +1,17 @@
+{
+  "baseFontSize": 17,
+  "cssTheme": "Composer",
+  "theme": "system",
+  "translucency": false,
+  "enabledCssSnippets": [
+    "font-size",
+    "MCL Multi Column"
+  ],
+  "textFontFamily": "LXGW WenKai,Bookerly,LXGW ZhenKai GB,Alibaba PuHuiTi 2.0,LXGW Neo XiHei,LXGW WenKai Mono,Noto Sans Mono",
+  "monospaceFontFamily": "SauceCodePro Nerd Font Mono",
+  "interfaceFontFamily": "Bookerly,Alibaba PuHuiTi 2.0,American Typewriter,FuraMono Nerd Font",
+  "accentColor": "#2484eb",
+  "nativeMenus": false,
+  "baseFontSizeAction": false,
+  "showRibbon": true
+}

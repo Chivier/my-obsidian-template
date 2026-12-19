@@ -1,0 +1,194 @@
+{
+  "inputPrompt": "single-line",
+  "useSelectionAsCaptureValue": true,
+  "searchNestedChoices": true,
+  "templateFolderPaths": [
+    "Templates"
+  ],
+  "announceUpdates": "all",
+  "version": "2.24.2",
+  "dateAliases": {
+    "t": "today",
+    "tm": "tomorrow",
+    "yd": "yesterday",
+    "nw": "next week",
+    "nm": "next month",
+    "ny": "next year",
+    "lw": "last week",
+    "lm": "last month",
+    "ly": "last year"
+  },
+  "migrations": {
+    "migrateToMacroIDFromEmbeddedMacro": true,
+    "useQuickAddTemplateFolder": true,
+    "incrementFileNameSettingMoveToDefaultBehavior": true,
+    "mutualExclusionInsertAfterAndWriteToBottomOfFile": true,
+    "setVersionAfterUpdateModalRelease": true,
+    "addDefaultAIProviders": true,
+    "removeMacroIndirection": true,
+    "migrateFileOpeningSettings": true,
+    "setProviderModelDiscoveryMode": true,
+    "backfillFileOpeningDefaults": true,
+    "migrateProviderApiKeysToSecretStorage": true,
+    "consolidateFileExistsBehavior": true,
+    "repairTemplateFileExistsBehavior": true,
+    "migrateToMultipleTemplateFolders": true,
+    "refreshStaleDefaultModelSeeds": true,
+    "pinAiModelRefs": true
+  },
+  "choices": [
+    {
+      "id": "0b873973-4178-44b4-82b5-01f05288c251",
+      "name": "收件箱",
+      "type": "Template",
+      "command": true,
+      "templatePath": "Templates/Note.md",
+      "fileNameFormat": {
+        "enabled": false,
+        "format": ""
+      },
+      "folder": {
+        "enabled": true,
+        "folders": [
+          "0-Draft"
+        ],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": false
+      },
+      "openFile": true,
+      "fileExistsBehavior": {
+        "kind": "prompt"
+      }
+    },
+    {
+      "id": "ce855552-5d50-4b41-91f5-4b2d92e1116c",
+      "name": "新建笔记",
+      "type": "Multi",
+      "command": true,
+      "choices": [
+        {
+          "id": "3405c9d8-63df-4230-bb08-e689cbcd6ff8",
+          "name": "🗒️ Article",
+          "type": "Template",
+          "command": true,
+          "templatePath": "Templates/ArticleTemplate.md",
+          "fileNameFormat": {
+            "enabled": false,
+            "format": ""
+          },
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "0-Draft"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "openFile": true,
+          "fileExistsBehavior": {
+            "kind": "prompt"
+          }
+        },
+        {
+          "id": "730bc170-994c-4e46-a1f2-da436e4aa7ce",
+          "name": "🗒️ ProjectNote",
+          "type": "Template",
+          "command": true,
+          "templatePath": "Templates/Project.md",
+          "fileNameFormat": {
+            "enabled": false,
+            "format": ""
+          },
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "0-Draft"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "openFile": true,
+          "fileExistsBehavior": {
+            "kind": "prompt"
+          }
+        },
+        {
+          "id": "4b2361bc-0865-4325-a9fd-5035dd6781b9",
+          "name": "💡 Ideas",
+          "type": "Template",
+          "command": true,
+          "templatePath": "Templates/Note.md",
+          "fileNameFormat": {
+            "enabled": false,
+            "format": ""
+          },
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "0-Draft"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "openFile": true,
+          "fileExistsBehavior": {
+            "kind": "prompt"
+          }
+        },
+        {
+          "id": "3b0e1539-03f1-47c4-a298-eae611eeecf8",
+          "name": "🗒️ Reading Notes",
+          "type": "Template",
+          "command": true,
+          "templatePath": "Templates/ReadingNoteTemplate.md",
+          "fileNameFormat": {
+            "enabled": true,
+            "format": "{{VALUE}} Notes"
+          },
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "0-Draft"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "openFile": true,
+          "fileExistsBehavior": {
+            "kind": "prompt"
+          }
+        },
+        {
+          "id": "947db428-c3ff-4ad5-aaf0-3dba435548a9",
+          "name": "🎞 QuickShow",
+          "type": "Template",
+          "command": true,
+          "templatePath": "Templates/ShowTemplate.md",
+          "fileNameFormat": {
+            "enabled": false,
+            "format": ""
+          },
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "0-Draft"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "openFile": true,
+          "fileExistsBehavior": {
+            "kind": "prompt"
+          }
+        }
+      ]
+    }
+  ],
+  "globalVariables": {}
+}
